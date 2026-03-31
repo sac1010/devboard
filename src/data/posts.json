@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "getting-started-with-nextjs",
+    "title": "Getting Started with Next.js",
+    "content": "Next.js is a powerful React framework that enables server-side rendering, static site generation, and much more out of the box.\n\nWith the App Router, Next.js introduces a new paradigm for building web applications. Server Components run on the server by default, reducing the JavaScript sent to the client.\n\nThe file-system based routing makes it intuitive to create pages — just add a page.tsx file in the right directory and you have a new route.\n\nWhether you're building a simple blog or a complex SaaS application, Next.js provides the tools you need to ship fast, SEO-friendly web apps.",
+    "author": "admin",
+    "coverImage": "/covers/nextjs.svg",
+    "createdAt": "2026-03-25T10:00:00.000Z",
+    "likes": 12
+  },
+  {
+    "slug": "understanding-server-components",
+    "title": "Understanding React Server Components",
+    "content": "React Server Components represent a fundamental shift in how we think about React applications. They execute on the server and send rendered HTML to the client.\n\nThe key benefit is that Server Components never ship JavaScript to the browser. This means your component can directly access databases, read files, or call internal APIs without exposing secrets.\n\nClient Components, marked with 'use client', are still pre-rendered on the server for the initial HTML, but they also hydrate in the browser to add interactivity.\n\nThe golden rule: push 'use client' as far down the component tree as possible. Only the interactive leaf nodes need to be Client Components.",
+    "author": "admin",
+    "coverImage": "/covers/react.svg",
+    "createdAt": "2026-03-27T14:30:00.000Z",
+    "likes": 8
+  },
+  {
+    "slug": "mastering-server-actions",
+    "title": "Mastering Server Actions in Next.js",
+    "content": "Server Actions are functions that run on the server but can be called directly from your components. They replace the need for API routes in many cases.\n\nDefine a Server Action by adding 'use server' at the top of a file or inside a function. You can use them in form actions, event handlers, or effects.\n\nServer Actions integrate seamlessly with React's form handling. Combined with useActionState, you get built-in pending states, error handling, and progressive enhancement.\n\nAfter mutating data, call revalidatePath() or revalidateTag() to refresh cached pages. This is how ISR and Server Actions work together.",
+    "author": "admin",
+    "coverImage": "/covers/actions.svg",
+    "createdAt": "2026-03-29T09:15:00.000Z",
+    "likes": 15
+  },
+  {
+    "slug": "css-in-nextjs-with-tailwind",
+    "title": "Styling Next.js Apps with Tailwind CSS",
+    "content": "Tailwind CSS is a utility-first CSS framework that pairs perfectly with Next.js. Instead of writing custom CSS classes, you compose styles using utility classes directly in your markup.\n\nTailwind CSS v4 brings significant improvements including a new engine, automatic content detection, and simplified configuration. The new @import syntax replaces the old @tailwind directives.\n\nDark mode support is built-in — just prefix any utility with 'dark:' to apply it when dark mode is active. Responsive design follows a similar pattern with breakpoint prefixes like 'sm:', 'md:', and 'lg:'.\n\nCombined with Next.js, Tailwind produces optimized CSS bundles with only the classes you actually use, keeping your styles lean and performant.",
+    "author": "admin",
+    "coverImage": "/covers/tailwind.svg",
+    "createdAt": "2026-03-30T16:45:00.000Z",
+    "likes": 6
+  }
+]
